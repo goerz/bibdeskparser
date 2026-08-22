@@ -6,7 +6,7 @@
   <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Preprints &mdash; BibDeskParser 0.8.1 documentation</title>
+  <title>Preprints &mdash; BibDeskParser 0.8.1+dev (afbce00) documentation</title>
       <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=d75fae25" />
       <link rel="stylesheet" type="text/css" href="_static/css/theme.css?v=9edc463e" />
       <link rel="stylesheet" type="text/css" href="_static/graphviz.css?v=4ae1632d" />
@@ -16,7 +16,7 @@
   
       <script src="_static/jquery.js?v=5d32c60e"></script>
       <script src="_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
-      <script src="_static/documentation_options.js?v=ec16d22d"></script>
+      <script src="_static/documentation_options.js?v=653f7617"></script>
       <script src="_static/doctools.js?v=fd6eb6e6"></script>
       <script src="_static/sphinx_highlight.js?v=6ffebe34"></script>
       <script src="_static/clipboard.min.js?v=a7894cd8"></script>
@@ -39,7 +39,7 @@
   </a>
 
   <div class="version">
-    v0.8.1
+    v0.8.1+dev
   </div>
 <div role="search">
   <form id="rtd-search-form" class="wy-form" action="search.html" method="get">
@@ -72,13 +72,14 @@
 <li class="toctree-l3"><a class="reference internal" href="#nonstandard-biblatex-types">Nonstandard BibLaTeX types</a></li>
 </ul>
 </li>
-<li class="toctree-l2"><a class="reference internal" href="#how-bibdeskparser-stores-preprint-only-entries">How <code class="docutils literal notranslate"><span class="pre">bibdeskparser</span></code> stores preprint-only entries</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#preprints-convention">How <code class="docutils literal notranslate"><span class="pre">bibdeskparser</span></code> stores preprint-only entries</a></li>
 <li class="toctree-l2"><a class="reference internal" href="#exporting-preprint-only-entries">Exporting preprint-only entries</a></li>
-<li class="toctree-l2"><a class="reference internal" href="#the-archive-field">The <code class="docutils literal notranslate"><span class="pre">archive</span></code> field</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#preprints-archive-field">The <code class="docutils literal notranslate"><span class="pre">archive</span></code> field</a></li>
 <li class="toctree-l2"><a class="reference internal" href="#preprint-information-on-published-papers">Preprint information on <em>published</em> papers</a></li>
 </ul>
 </li>
 <li class="toctree-l1"><a class="reference internal" href="assets.html">External Assets</a></li>
+<li class="toctree-l1"><a class="reference internal" href="semantic.html">Semantic Indexing</a></li>
 </ul>
 <p class="caption" role="heading"><span class="caption-text">Reference</span></p>
 <ul>
@@ -192,8 +193,8 @@
 <p>The <code class="docutils literal notranslate"><span class="pre">bibdeskparser</span></code> library does not build around a non-standard type like <code class="docutils literal notranslate"><span class="pre">&#64;online</span></code> because BibDesk at its heart is a classic-BibTeX program. Its preview pane runs real <code class="docutils literal notranslate"><span class="pre">bibtex</span></code>, not <code class="docutils literal notranslate"><span class="pre">biber</span></code>, and a <code class="docutils literal notranslate"><span class="pre">.bib</span></code> database maintained for years across collaborations and journal submission systems cannot assume that every document downstream of it will use biblatex. An <code class="docutils literal notranslate"><span class="pre">&#64;online</span></code> entry that renders beautifully under biblatex degrades to “Author. Title, year.” the moment someone feeds the same file to <code class="docutils literal notranslate"><span class="pre">plain</span></code> or <code class="docutils literal notranslate"><span class="pre">IEEEtran</span></code>. The stored form therefore stays within classic BibTeX; biblatex reads the <code class="docutils literal notranslate"><span class="pre">eprint</span></code> fields it carries anyway.</p>
 </section>
 </section>
-<section id="how-bibdeskparser-stores-preprint-only-entries">
-<span id="preprints-convention"></span><h2>How <code class="docutils literal notranslate"><span class="pre">bibdeskparser</span></code> stores preprint-only entries<a class="headerlink" href="#how-bibdeskparser-stores-preprint-only-entries" title="Link to this heading"></a></h2>
+<section id="preprints-convention">
+<span id="how-bibdeskparser-stores-preprint-only-entries"></span><h2>How <code class="docutils literal notranslate"><span class="pre">bibdeskparser</span></code> stores preprint-only entries<a class="headerlink" href="#preprints-convention" title="Link to this heading"></a></h2>
 <p><code class="docutils literal notranslate"><span class="pre">bibdeskparser</span></code> stores a preprint-only work as an <code class="docutils literal notranslate"><span class="pre">&#64;unpublished</span></code> entry that carries the structured <code class="docutils literal notranslate"><span class="pre">eprint</span></code> fields, a pseudo-journal, the DOI, and a publication-status note:</p>
 <div class="highlight-bibtex notranslate"><div class="highlight"><pre><span></span><span class="nc">@unpublished</span><span class="p">{</span><span class="nl">Wilhelm2003.10132</span><span class="p">,</span>
 <span class="w">    </span><span class="na">Author</span><span class="w"> </span><span class="p">=</span><span class="w"> </span><span class="s">{Wilhelm, Frank K. and others}</span><span class="p">,</span>
@@ -223,8 +224,8 @@
 </ul>
 <p>Every form derives whatever it needs (<code class="docutils literal notranslate"><span class="pre">eprint</span></code> from the pseudo-journal or vice versa), so all stored forms export identically; minimal exports reduce to the essential fields of the chosen form – always including <code class="docutils literal notranslate"><span class="pre">eprint</span></code>/<code class="docutils literal notranslate"><span class="pre">archiveprefix</span></code> for the structured forms, and always keeping a stored <code class="docutils literal notranslate"><span class="pre">note</span></code>. The stored entry itself never changes.</p>
 </section>
-<section id="the-archive-field">
-<span id="preprints-archive-field"></span><h2>The <code class="docutils literal notranslate"><span class="pre">archive</span></code> field<a class="headerlink" href="#the-archive-field" title="Link to this heading"></a></h2>
+<section id="preprints-archive-field">
+<span id="the-archive-field"></span><h2>The <code class="docutils literal notranslate"><span class="pre">archive</span></code> field<a class="headerlink" href="#preprints-archive-field" title="Link to this heading"></a></h2>
 <p>REVTeX’s <code class="docutils literal notranslate"><span class="pre">apsrev4-x</span></code>/<code class="docutils literal notranslate"><span class="pre">aipnum4-x</span></code> styles construct the hyperlink of a rendered eprint as <code class="docutils literal notranslate"><span class="pre">&lt;archive&gt;/&lt;eprint&gt;</span></code>, where <code class="docutils literal notranslate"><span class="pre">archive</span></code> is a BibTeX field with the built-in default <code class="docutils literal notranslate"><span class="pre">https://arxiv.org/abs</span></code> – the SPIRES-era companion of <code class="docutils literal notranslate"><span class="pre">eprint</span></code>/<code class="docutils literal notranslate"><span class="pre">archiveprefix</span></code> that modern BibTeX exports no longer emit. For arXiv identifiers the default is right; for any other archive it produces a broken link, and no other field can compensate (<code class="docutils literal notranslate"><span class="pre">&#64;unpublished</span></code> ignores <code class="docutils literal notranslate"><span class="pre">url</span></code> entirely).</p>
 <p><code class="docutils literal notranslate"><span class="pre">bibdeskparser</span></code> therefore emits the <code class="docutils literal notranslate"><span class="pre">archive</span></code> field automatically wherever the structured eprint fields of a non-arXiv preprint are exported: <code class="docutils literal notranslate"><span class="pre">Archive</span> <span class="pre">=</span> <span class="pre">{https://hal.science}</span></code> for a HAL identifier, <code class="docutils literal notranslate"><span class="pre">Archive</span> <span class="pre">=</span> <span class="pre">{https://www.biorxiv.org/content/10.1101}</span></code> for bioRxiv, and so on. The base URL is derived from the archive’s URL template in the <a class="reference internal" href="config.html#config-preprint-archives"><span class="std std-ref"><code class="docutils literal notranslate"><span class="pre">[preprint_archives]</span></code> table</span></a> whenever the template has the form <code class="docutils literal notranslate"><span class="pre">&lt;base&gt;/{id}</span></code>; archives whose page URLs embed the identifier differently (SSRN, ChemRxiv) get no <code class="docutils literal notranslate"><span class="pre">archive</span></code> field – for those, prefer the <code class="docutils literal notranslate"><span class="pre">article</span></code> export form, whose link does not rely on the eprint machinery. A stored <code class="docutils literal notranslate"><span class="pre">archive</span></code> field is always exported as-is; conversely, <code class="docutils literal notranslate"><span class="pre">import</span></code> drops an <code class="docutils literal notranslate"><span class="pre">archive</span></code> field that matches the derivable base, since exports regenerate it.</p>
 </section>
@@ -247,7 +248,7 @@
 
   <div role="contentinfo">
     <p>&#169; Copyright 2026, Michael Goerz.
-      <span class="lastupdated">Last updated on Aug 21, 2026.
+      <span class="lastupdated">Last updated on Dec 05, 2026.
       </span></p>
   </div>
 

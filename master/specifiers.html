@@ -6,7 +6,7 @@
   <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Format Specifiers &mdash; BibDeskParser 0.8.1 documentation</title>
+  <title>Format Specifiers &mdash; BibDeskParser 0.8.1+dev (afbce00) documentation</title>
       <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=d75fae25" />
       <link rel="stylesheet" type="text/css" href="_static/css/theme.css?v=9edc463e" />
       <link rel="stylesheet" type="text/css" href="_static/graphviz.css?v=4ae1632d" />
@@ -16,7 +16,7 @@
   
       <script src="_static/jquery.js?v=5d32c60e"></script>
       <script src="_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
-      <script src="_static/documentation_options.js?v=ec16d22d"></script>
+      <script src="_static/documentation_options.js?v=653f7617"></script>
       <script src="_static/doctools.js?v=fd6eb6e6"></script>
       <script src="_static/sphinx_highlight.js?v=6ffebe34"></script>
       <script src="_static/clipboard.min.js?v=a7894cd8"></script>
@@ -39,7 +39,7 @@
   </a>
 
   <div class="version">
-    v0.8.1
+    v0.8.1+dev
   </div>
 <div role="search">
   <form id="rtd-search-form" class="wy-form" action="search.html" method="get">
@@ -65,6 +65,7 @@
 <li class="toctree-l1"><a class="reference internal" href="bibdesk_format.html">BibDesk's .bib Format</a></li>
 <li class="toctree-l1"><a class="reference internal" href="preprints.html">Preprints</a></li>
 <li class="toctree-l1"><a class="reference internal" href="assets.html">External Assets</a></li>
+<li class="toctree-l1"><a class="reference internal" href="semantic.html">Semantic Indexing</a></li>
 </ul>
 <p class="caption" role="heading"><span class="caption-text">Reference</span></p>
 <ul class="current">
@@ -75,7 +76,7 @@
 <li class="toctree-l3"><a class="reference internal" href="#anatomy-of-a-specifier">Anatomy of a specifier</a></li>
 <li class="toctree-l3"><a class="reference internal" href="#author-names-a-a-p-p">Author names: <code class="docutils literal notranslate"><span class="pre">%a</span></code>, <code class="docutils literal notranslate"><span class="pre">%A</span></code>, <code class="docutils literal notranslate"><span class="pre">%p</span></code>, <code class="docutils literal notranslate"><span class="pre">%P</span></code></a></li>
 <li class="toctree-l3"><a class="reference internal" href="#title-t-t">Title: <code class="docutils literal notranslate"><span class="pre">%t</span></code>, <code class="docutils literal notranslate"><span class="pre">%T</span></code></a></li>
-<li class="toctree-l3"><a class="reference internal" href="#date-y-y-m">Date: <code class="docutils literal notranslate"><span class="pre">%y</span></code>, <code class="docutils literal notranslate"><span class="pre">%Y</span></code>, <code class="docutils literal notranslate"><span class="pre">%m</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#specifiers-dates">Date: <code class="docutils literal notranslate"><span class="pre">%y</span></code>, <code class="docutils literal notranslate"><span class="pre">%Y</span></code>, <code class="docutils literal notranslate"><span class="pre">%m</span></code></a></li>
 <li class="toctree-l3"><a class="reference internal" href="#arbitrary-fields-f-w">Arbitrary fields: <code class="docutils literal notranslate"><span class="pre">%f</span></code>, <code class="docutils literal notranslate"><span class="pre">%w</span></code></a></li>
 <li class="toctree-l3"><a class="reference internal" href="#conditional-text-s">Conditional text: <code class="docutils literal notranslate"><span class="pre">%s</span></code></a></li>
 <li class="toctree-l3"><a class="reference internal" href="#acronym-c">Acronym: <code class="docutils literal notranslate"><span class="pre">%c</span></code></a></li>
@@ -86,15 +87,15 @@
 <li class="toctree-l3"><a class="reference internal" href="#literal-characters-0-9">Literal characters: <code class="docutils literal notranslate"><span class="pre">%0</span></code>–<code class="docutils literal notranslate"><span class="pre">%9</span></code>, <code class="docutils literal notranslate"><span class="pre">%[</span></code>, <code class="docutils literal notranslate"><span class="pre">%]</span></code>, <code class="docutils literal notranslate"><span class="pre">%-</span></code></a></li>
 </ul>
 </li>
-<li class="toctree-l2"><a class="reference internal" href="#venue-initials-c-and-the-initials-mapping">Venue initials: <code class="docutils literal notranslate"><span class="pre">%c</span></code> and the <code class="docutils literal notranslate"><span class="pre">[initials]</span></code> mapping</a></li>
-<li class="toctree-l2"><a class="reference internal" href="#unique-specifiers">Unique specifiers</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="#specifiers-initials">Venue initials: <code class="docutils literal notranslate"><span class="pre">%c</span></code> and the <code class="docutils literal notranslate"><span class="pre">[initials]</span></code> mapping</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#specifiers-unique">Unique specifiers</a><ul>
 <li class="toctree-l3"><a class="reference internal" href="#deterministic-unique-characters">Deterministic unique characters</a></li>
 </ul>
 </li>
-<li class="toctree-l2"><a class="reference internal" href="#sanitization">Sanitization</a></li>
-<li class="toctree-l2"><a class="reference internal" href="#file-name-formats">File-name formats</a></li>
-<li class="toctree-l2"><a class="reference internal" href="#asset-path-patterns">Asset path patterns</a></li>
-<li class="toctree-l2"><a class="reference internal" href="#differences-from-bibdesk">Differences from BibDesk</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#specifiers-sanitization">Sanitization</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#specifiers-files">File-name formats</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#specifiers-assets">Asset path patterns</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#specifiers-differences">Differences from BibDesk</a></li>
 </ul>
 </li>
 <li class="toctree-l1"><a class="reference internal" href="cli.html">CLI</a></li>
@@ -257,8 +258,8 @@
 </pre></div>
 </div>
 </section>
-<section id="date-y-y-m">
-<span id="specifiers-dates"></span><h3>Date: <code class="docutils literal notranslate"><span class="pre">%y</span></code>, <code class="docutils literal notranslate"><span class="pre">%Y</span></code>, <code class="docutils literal notranslate"><span class="pre">%m</span></code><a class="headerlink" href="#date-y-y-m" title="Link to this heading"></a></h3>
+<section id="specifiers-dates">
+<span id="date-y-y-m"></span><h3>Date: <code class="docutils literal notranslate"><span class="pre">%y</span></code>, <code class="docutils literal notranslate"><span class="pre">%Y</span></code>, <code class="docutils literal notranslate"><span class="pre">%m</span></code><a class="headerlink" href="#specifiers-dates" title="Link to this heading"></a></h3>
 <ul class="simple">
 <li><p><code class="docutils literal notranslate"><span class="pre">%y</span></code> / <code class="docutils literal notranslate"><span class="pre">%Y</span></code> – the year, two-digit / four-digit.</p></li>
 <li><p><code class="docutils literal notranslate"><span class="pre">%m</span></code> – the month as two digits, read from a number or an English month name (<code class="docutils literal notranslate"><span class="pre">aug</span></code>, <code class="docutils literal notranslate"><span class="pre">August</span></code>).</p></li>
@@ -386,8 +387,8 @@
 </div>
 </section>
 </section>
-<section id="venue-initials-c-and-the-initials-mapping">
-<span id="specifiers-initials"></span><h2>Venue initials: <code class="docutils literal notranslate"><span class="pre">%c</span></code> and the <code class="docutils literal notranslate"><span class="pre">[initials]</span></code> mapping<a class="headerlink" href="#venue-initials-c-and-the-initials-mapping" title="Link to this heading"></a></h2>
+<section id="specifiers-initials">
+<span id="venue-initials-c-and-the-initials-mapping"></span><h2>Venue initials: <code class="docutils literal notranslate"><span class="pre">%c</span></code> and the <code class="docutils literal notranslate"><span class="pre">[initials]</span></code> mapping<a class="headerlink" href="#specifiers-initials" title="Link to this heading"></a></h2>
 <p><code class="docutils literal notranslate"><span class="pre">%c{Field}</span></code> builds an acronym from the uppercased first letters of the words of a field value. The trailing number is the <em>small word length</em>: words no longer than it are dropped, except words ending in a period (like the <code class="docutils literal notranslate"><span class="pre">Phys.</span></code> and <code class="docutils literal notranslate"><span class="pre">Rev.</span></code> of a journal abbreviation), which always count. The default is 3.</p>
 <p>Because that default drops words of three or fewer letters, a value like <code class="docutils literal notranslate"><span class="pre">Phys.</span> <span class="pre">Rev.</span> <span class="pre">A</span></code> would lose its trailing <code class="docutils literal notranslate"><span class="pre">A</span></code>. <strong>The recommended pattern is therefore <code class="docutils literal notranslate"><span class="pre">%c{journal}0</span></code>:</strong> the trailing <code class="docutils literal notranslate"><span class="pre">0</span></code> sets the small word length to zero, so no words are omitted and the acronym is built from every word. <code class="docutils literal notranslate"><span class="pre">Phys.</span> <span class="pre">Rev.</span> <span class="pre">A</span></code> then abbreviates to <code class="docutils literal notranslate"><span class="pre">PRA</span></code> with no manual configuration:</p>
 <div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">bib</span><span class="o">.</span><span class="n">eval_format_spec</span><span class="p">(</span><span class="n">key</span><span class="p">,</span> <span class="s2">"</span><span class="si">%c{journal}</span><span class="s2">0"</span><span class="p">)</span>  <span class="c1"># keep every word</span>
@@ -412,8 +413,8 @@
 </div>
 <p>Conference <code class="docutils literal notranslate"><span class="pre">booktitle</span></code> values are awkward for a plain acronym — they carry a volume number and a long subtitle that change from year to year — so this mapping is the intended way to pin a stable abbreviation (here <code class="docutils literal notranslate"><span class="pre">SPIE</span></code> rather than the raw acronym <code class="docutils literal notranslate"><span class="pre">PSOAQS</span></code>). Because the mapping matches the <em>full</em> field value, and that value differs for every proceedings volume, it is often cleaner to store the <code class="docutils literal notranslate"><span class="pre">booktitle</span></code> as an <code class="docutils literal notranslate"><span class="pre">&#64;string</span></code> macro and key the mapping by the macro name: one macro (e.g. <code class="docutils literal notranslate"><span class="pre">spie_oqspm</span></code>) can then stand in for every volume of the series, and <code class="docutils literal notranslate"><span class="pre">[initials.booktitle]</span></code> needs only the single entry <code class="docutils literal notranslate"><span class="pre">spie_oqspm</span> <span class="pre">=</span> <span class="pre">&quot;SPIE&quot;</span></code>.</p>
 </section>
-<section id="unique-specifiers">
-<span id="specifiers-unique"></span><h2>Unique specifiers<a class="headerlink" href="#unique-specifiers" title="Link to this heading"></a></h2>
+<section id="specifiers-unique">
+<span id="unique-specifiers"></span><h2>Unique specifiers<a class="headerlink" href="#specifiers-unique" title="Link to this heading"></a></h2>
 <p>At most one <code class="docutils literal notranslate"><span class="pre">%u</span></code> (lowercase letters), <code class="docutils literal notranslate"><span class="pre">%U</span></code> (uppercase letters), or <code class="docutils literal notranslate"><span class="pre">%n</span></code> (digits) may occur in a format. It inserts, at its position, characters that make the key unique within the library (in a <a class="reference internal" href="#specifiers-files"><span class="std std-ref">file-name format</span></a>, where it is required, unique against the files at the target location). With a trailing count of <code class="docutils literal notranslate"><span class="pre">0</span></code>, characters are only added when needed for disambiguation; with a fixed count <code class="docutils literal notranslate"><span class="pre">N</span></code>, exactly <code class="docutils literal notranslate"><span class="pre">N</span></code> characters are always added:</p>
 <div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">bib</span><span class="p">[</span><span class="s2">"Goerz2014"</span><span class="p">]</span> <span class="o">=</span> <span class="n">Entry</span><span class="p">(</span>
 <span class="gp">... </span>    <span class="s2">"article"</span><span class="p">,</span>
@@ -449,8 +450,8 @@
 <p>(If the hashed candidate is taken, sequential search is the fallback.) The exact format <code class="docutils literal notranslate"><span class="pre">%a1:%Y%u[Title]2</span></code> — or with <code class="docutils literal notranslate"><span class="pre">[Doi]</span></code> — is BibDesk’s “universal cite key”, hash-compatible with the Papers 2/3 reference manager.</p>
 </section>
 </section>
-<section id="sanitization">
-<span id="specifiers-sanitization"></span><h2>Sanitization<a class="headerlink" href="#sanitization" title="Link to this heading"></a></h2>
+<section id="specifiers-sanitization">
+<span id="sanitization"></span><h2>Sanitization<a class="headerlink" href="#specifiers-sanitization" title="Link to this heading"></a></h2>
 <p>This section describes the citation-key context; file names are sanitized differently (see <a class="reference internal" href="#specifiers-files"><span class="std std-ref">file-name formats</span></a>). Generated keys must be TeX-safe. Every field value is cleaned up before it enters the key:</p>
 <ol class="arabic simple">
 <li><p>TeX markup is removed, per the <code class="docutils literal notranslate"><span class="pre">clean</span></code> option of the <code class="docutils literal notranslate"><span class="pre">[auto_key]</span></code> configuration table: <code class="docutils literal notranslate"><span class="pre">&quot;tex&quot;</span></code> (the default) removes commands like <code class="docutils literal notranslate"><span class="pre">\emph{...}</span></code> and all braces, <code class="docutils literal notranslate"><span class="pre">&quot;braces&quot;</span></code> removes only braces, and <code class="docutils literal notranslate"><span class="pre">&quot;none&quot;</span></code> disables this step.</p></li>
@@ -487,8 +488,8 @@
 <p>The result is a spelling approximation, not a transliteration: BibDesk strips accented characters of their accent (<code class="docutils literal notranslate"><span class="pre">Müller</span></code> → <code class="docutils literal notranslate"><span class="pre">Muller</span></code>) and does not apply German conventions (<code class="docutils literal notranslate"><span class="pre">Mueller</span></code>). If you want <code class="docutils literal notranslate"><span class="pre">Mueller</span></code>, hard-code the intended key with a two-argument <code class="docutils literal notranslate"><span class="pre">rekey</span></code>. Literal text in the format itself is sanitized similarly (whitespace becomes <code class="docutils literal notranslate"><span class="pre">-</span></code>; characters invalid in a hand-typed key are dropped, which notably includes <code class="docutils literal notranslate"><span class="pre">(</span></code>, <code class="docutils literal notranslate"><span class="pre">)</span></code>, and <code class="docutils literal notranslate"><span class="pre">&#64;</span></code>), except that it is not ASCII-folded, so a non-ASCII character written into a format is dropped rather than folded.</p>
 <p>The <code class="docutils literal notranslate"><span class="pre">lowercase</span></code> option of the <code class="docutils literal notranslate"><span class="pre">[auto_key]</span></code> table lowercases the whole generated key; a <code class="docutils literal notranslate"><span class="pre">%U</span></code> specifier then adds lowercase characters, like <code class="docutils literal notranslate"><span class="pre">%u</span></code>.</p>
 </section>
-<section id="file-name-formats">
-<span id="specifiers-files"></span><h2>File-name formats<a class="headerlink" href="#file-name-formats" title="Link to this heading"></a></h2>
+<section id="specifiers-files">
+<span id="file-name-formats"></span><h2>File-name formats<a class="headerlink" href="#specifiers-files" title="Link to this heading"></a></h2>
 <p>A format for attachment file names (BibDesk’s <em>AutoFile</em> feature) is the same language, with a few differences. It is configured in the <a class="reference internal" href="config.html#config-auto-file"><span class="std std-ref"><code class="docutils literal notranslate"><span class="pre">[auto_file]</span></code> table</span></a> and used by <a class="reference internal" href="apidocs/bibdeskparser/bibdeskparser.html#bibdeskparser.Library.rename_file" title="bibdeskparser.Library.rename_file"><code class="xref py py-meth docutils literal notranslate"><span class="pre">Library.rename_file</span></code></a> without a <code class="docutils literal notranslate"><span class="pre">new_filename</span></code> and by <a class="reference internal" href="apidocs/bibdeskparser/bibdeskparser.html#bibdeskparser.Library.add_file" title="bibdeskparser.Library.add_file"><code class="xref py py-meth docutils literal notranslate"><span class="pre">Library.add_file</span></code></a> when auto-filing (see the <a class="reference internal" href="howto.html#howto-auto-file"><span class="std std-ref">how-to guide</span></a>); the generated name is interpreted relative to the configured auto-file <em>location</em>.</p>
 <ul class="simple">
 <li><p>The original-file-name specifiers <code class="docutils literal notranslate"><span class="pre">%l</span></code>, <code class="docutils literal notranslate"><span class="pre">%L</span></code>, <code class="docutils literal notranslate"><span class="pre">%e</span></code>, and <code class="docutils literal notranslate"><span class="pre">%E</span></code> (documented above) are available.</p></li>
@@ -538,12 +539,12 @@
 </div>
 <p><strong>The recommended format is <code class="docutils literal notranslate"><span class="pre">%f{Cite</span> <span class="pre">Key}%u0%e</span></code>:</strong> it names each attachment after its entry’s citation key while preserving the file’s real extension. Prefer <code class="docutils literal notranslate"><span class="pre">%e</span></code> over hard-coding an extension like <code class="docutils literal notranslate"><span class="pre">.pdf</span></code>, which would mislabel a <code class="docutils literal notranslate"><span class="pre">.ps</span></code> or <code class="docutils literal notranslate"><span class="pre">.epub</span></code> attachment; <code class="docutils literal notranslate"><span class="pre">%e</span></code> renders identically for PDFs and stays correct for everything else.</p>
 </section>
-<section id="asset-path-patterns">
-<span id="specifiers-assets"></span><h2>Asset path patterns<a class="headerlink" href="#asset-path-patterns" title="Link to this heading"></a></h2>
+<section id="specifiers-assets">
+<span id="asset-path-patterns"></span><h2>Asset path patterns<a class="headerlink" href="#specifiers-assets" title="Link to this heading"></a></h2>
 <p>The path patterns of the <a class="reference internal" href="config.html#config-assets"><span class="std std-ref"><code class="docutils literal notranslate"><span class="pre">[assets]</span></code> table</span></a> (see <a class="reference internal" href="assets.html#external-assets"><span class="std std-ref">External Assets</span></a>) use the file-name dialect – file-name sanitization, <code class="docutils literal notranslate"><span class="pre">/</span></code> as a directory separator – with the specifiers that would break deterministic, filesystem-free resolution rejected: the unique specifiers <code class="docutils literal notranslate"><span class="pre">%u</span></code>/<code class="docutils literal notranslate"><span class="pre">%U</span></code>/<code class="docutils literal notranslate"><span class="pre">%n</span></code> (there is no collision to resolve; the path <em>is</em> the asset’s identity), the random specifiers <code class="docutils literal notranslate"><span class="pre">%r</span></code>/<code class="docutils literal notranslate"><span class="pre">%R</span></code>/<code class="docutils literal notranslate"><span class="pre">%d</span></code>, and the original-name specifiers <code class="docutils literal notranslate"><span class="pre">%l</span></code>/<code class="docutils literal notranslate"><span class="pre">%L</span></code>/<code class="docutils literal notranslate"><span class="pre">%e</span></code>/<code class="docutils literal notranslate"><span class="pre">%E</span></code> (an asset has no pre-existing file name). A pattern must be a relative path; a trailing <code class="docutils literal notranslate"><span class="pre">/</span></code> marks a directory-valued asset.</p>
 </section>
-<section id="differences-from-bibdesk">
-<span id="specifiers-differences"></span><h2>Differences from BibDesk<a class="headerlink" href="#differences-from-bibdesk" title="Link to this heading"></a></h2>
+<section id="specifiers-differences">
+<span id="differences-from-bibdesk"></span><h2>Differences from BibDesk<a class="headerlink" href="#specifiers-differences" title="Link to this heading"></a></h2>
 <ul class="simple">
 <li><p>BibDesk applies its <em>Preferences → Cite Key</em> and <em>Preferences → AutoFile</em> options; the equivalents here are the <code class="docutils literal notranslate"><span class="pre">format_spec</span></code>, <code class="docutils literal notranslate"><span class="pre">lowercase</span></code>, and <code class="docutils literal notranslate"><span class="pre">clean</span></code> keys of the <code class="docutils literal notranslate"><span class="pre">[auto_key]</span></code> and <code class="docutils literal notranslate"><span class="pre">[auto_file]</span></code> configuration tables. BibDesk’s two strictest file-name cleaning levels (Windows-safe characters, and lossy ASCII) have no equivalent; <code class="docutils literal notranslate"><span class="pre">clean</span></code> stops at <code class="docutils literal notranslate"><span class="pre">&quot;tex&quot;</span></code>.</p></li>
 <li><p>BibDesk files attachments into its global <em>Papers Folder</em> preference, falling back to the document’s own directory when it is empty. The equivalent here is the <code class="docutils literal notranslate"><span class="pre">location</span></code> key of <code class="docutils literal notranslate"><span class="pre">[auto_file]</span></code>, whose default <code class="docutils literal notranslate"><span class="pre">&quot;.&quot;</span></code> (the <code class="docutils literal notranslate"><span class="pre">.bib</span></code> file’s directory) corresponds to the empty Papers Folder.</p></li>
@@ -566,7 +567,7 @@
 
   <div role="contentinfo">
     <p>&#169; Copyright 2026, Michael Goerz.
-      <span class="lastupdated">Last updated on Aug 21, 2026.
+      <span class="lastupdated">Last updated on Dec 05, 2026.
       </span></p>
   </div>
 

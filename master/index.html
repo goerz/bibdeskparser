@@ -6,7 +6,7 @@
   <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Welcome to BibDeskParser’s documentation! &mdash; BibDeskParser 0.8.1 documentation</title>
+  <title>Welcome to BibDeskParser’s documentation! &mdash; BibDeskParser 0.8.1+dev (afbce00) documentation</title>
       <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=d75fae25" />
       <link rel="stylesheet" type="text/css" href="_static/css/theme.css?v=9edc463e" />
       <link rel="stylesheet" type="text/css" href="_static/graphviz.css?v=4ae1632d" />
@@ -16,7 +16,7 @@
   
       <script src="_static/jquery.js?v=5d32c60e"></script>
       <script src="_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
-      <script src="_static/documentation_options.js?v=ec16d22d"></script>
+      <script src="_static/documentation_options.js?v=653f7617"></script>
       <script src="_static/doctools.js?v=fd6eb6e6"></script>
       <script src="_static/sphinx_highlight.js?v=6ffebe34"></script>
       <script src="_static/clipboard.min.js?v=a7894cd8"></script>
@@ -38,7 +38,7 @@
   </a>
 
   <div class="version">
-    v0.8.1
+    v0.8.1+dev
   </div>
 <div role="search">
   <form id="rtd-search-form" class="wy-form" action="search.html" method="get">
@@ -64,6 +64,7 @@
 <li class="toctree-l1"><a class="reference internal" href="bibdesk_format.html">BibDesk's .bib Format</a></li>
 <li class="toctree-l1"><a class="reference internal" href="preprints.html">Preprints</a></li>
 <li class="toctree-l1"><a class="reference internal" href="assets.html">External Assets</a></li>
+<li class="toctree-l1"><a class="reference internal" href="semantic.html">Semantic Indexing</a></li>
 </ul>
 <p class="caption" role="heading"><span class="caption-text">Reference</span></p>
 <ul>
@@ -137,7 +138,7 @@
            <div itemprop="articleBody">
              
   <section class="tex2jax_ignore mathjax_ignore" id="welcome-to-bibdeskparser-s-documentation">
-<h1>Welcome to BibDeskParser’s documentation!<a class="headerlink" href="#welcome-to-bibdeskparser-s-documentation" title="Link to this heading"></a></h1>
+<span id="welcome-to-bibdeskparsers-documentation"></span><h1>Welcome to BibDeskParser’s documentation!<a class="headerlink" href="#welcome-to-bibdeskparser-s-documentation" title="Link to this heading"></a></h1>
 <p><a class="reference external" href="https://github.com/goerz/bibdeskparser"><img alt="Source code on Github" src="https://img.shields.io/badge/goerz-bibdeskparser-blue.svg?logo=github" /></a>
 <a class="reference external" href="https://pypi.python.org/pypi/bibdeskparser"><img alt="PyPI" src="https://img.shields.io/pypi/v/bibdeskparser" /></a>
 <a class="reference external" href="https://opensource.org/licenses/MIT"><img alt="MIT License" src="https://img.shields.io/badge/License-MIT-green.svg" /></a></p>
@@ -156,27 +157,27 @@
 <ul>
 <li class="toctree-l1"><a class="reference internal" href="howto.html">How-to Guides</a><ul>
 <li class="toctree-l2"><a class="reference internal" href="howto.html#how-to-manage-file-attachments">How to manage file attachments</a></li>
-<li class="toctree-l2"><a class="reference internal" href="howto.html#how-to-auto-file-attachments">How to auto-file attachments</a></li>
-<li class="toctree-l2"><a class="reference internal" href="howto.html#how-to-reconcile-attachments-against-a-folder-of-pdfs">How to reconcile attachments against a folder of PDFs</a></li>
-<li class="toctree-l2"><a class="reference internal" href="howto.html#how-to-track-companion-asset-files">How to track companion (asset) files</a></li>
-<li class="toctree-l2"><a class="reference internal" href="howto.html#how-to-define-or-rename-a-string-macro-journal-abbreviation">How to define or rename a <code class="docutils literal notranslate"><span class="pre">&#64;string</span></code> macro (journal abbreviation)</a></li>
+<li class="toctree-l2"><a class="reference internal" href="howto.html#howto-auto-file">How to auto-file attachments</a></li>
+<li class="toctree-l2"><a class="reference internal" href="howto.html#howto-reconcile-attachments">How to reconcile attachments against a folder of PDFs</a></li>
+<li class="toctree-l2"><a class="reference internal" href="howto.html#howto-assets">How to track companion (asset) files</a></li>
+<li class="toctree-l2"><a class="reference internal" href="howto.html#howto-string-macros">How to define or rename a <code class="docutils literal notranslate"><span class="pre">&#64;string</span></code> macro (journal abbreviation)</a></li>
 <li class="toctree-l2"><a class="reference internal" href="howto.html#how-to-organize-entries-into-groups">How to organize entries into groups</a></li>
 <li class="toctree-l2"><a class="reference internal" href="howto.html#how-to-tag-entries-with-keywords">How to tag entries with keywords</a></li>
 <li class="toctree-l2"><a class="reference internal" href="howto.html#how-to-store-database-level-metadata-document-info">How to store database-level metadata (document info)</a></li>
 <li class="toctree-l2"><a class="reference internal" href="howto.html#how-to-search-a-library">How to search a library</a></li>
 <li class="toctree-l2"><a class="reference internal" href="howto.html#how-to-find-and-resolve-duplicate-citation-keys">How to find and resolve duplicate citation keys</a></li>
-<li class="toctree-l2"><a class="reference internal" href="howto.html#how-to-automatically-generate-citation-keys">How to automatically generate citation keys</a></li>
+<li class="toctree-l2"><a class="reference internal" href="howto.html#howto-auto-keys">How to automatically generate citation keys</a></li>
 <li class="toctree-l2"><a class="reference internal" href="howto.html#how-to-add-a-reference-from-a-doi-arxiv-id-or-search-query">How to add a reference from a DOI, arXiv ID, or search query</a></li>
-<li class="toctree-l2"><a class="reference internal" href="howto.html#how-to-fill-in-missing-abstracts">How to fill in missing abstracts</a></li>
-<li class="toctree-l2"><a class="reference internal" href="howto.html#how-to-fill-in-missing-arxiv-identifiers">How to fill in missing arXiv identifiers</a></li>
-<li class="toctree-l2"><a class="reference internal" href="howto.html#how-to-fill-in-missing-dois">How to fill in missing DOIs</a></li>
-<li class="toctree-l2"><a class="reference internal" href="howto.html#how-to-manage-preprint-only-publications">How to manage preprint-only publications</a></li>
+<li class="toctree-l2"><a class="reference internal" href="howto.html#howto-add-abstract">How to fill in missing abstracts</a></li>
+<li class="toctree-l2"><a class="reference internal" href="howto.html#howto-add-preprint">How to fill in missing arXiv identifiers</a></li>
+<li class="toctree-l2"><a class="reference internal" href="howto.html#howto-add-doi">How to fill in missing DOIs</a></li>
+<li class="toctree-l2"><a class="reference internal" href="howto.html#howto-preprints">How to manage preprint-only publications</a></li>
 <li class="toctree-l2"><a class="reference internal" href="howto.html#how-to-import-bibtex-entries-from-a-publisher-or-another-library">How to import BibTeX entries from a publisher or another library</a></li>
 <li class="toctree-l2"><a class="reference internal" href="howto.html#how-to-edit-an-entry-in-your-text-editor">How to edit an entry in your text editor</a></li>
 <li class="toctree-l2"><a class="reference internal" href="howto.html#how-to-render-a-bibliography-in-a-specific-citation-format">How to render a bibliography in a specific citation format</a></li>
-<li class="toctree-l2"><a class="reference internal" href="howto.html#how-to-give-an-ai-coding-agent-access-to-your-library">How to give an AI coding agent access to your library</a></li>
+<li class="toctree-l2"><a class="reference internal" href="howto.html#howto-ai">How to give an AI coding agent access to your library</a></li>
 <li class="toctree-l2"><a class="reference internal" href="howto.html#how-to-export-a-minimal-bibtex-file-for-latex">How to export a minimal BibTeX file for LaTeX</a></li>
-<li class="toctree-l2"><a class="reference internal" href="howto.html#how-to-manage-an-exported-bib-file">How to manage an exported <code class="docutils literal notranslate"><span class="pre">.bib</span></code> file</a></li>
+<li class="toctree-l2"><a class="reference internal" href="howto.html#howto-manage-export">How to manage an exported <code class="docutils literal notranslate"><span class="pre">.bib</span></code> file</a></li>
 </ul>
 </li>
 </ul>
@@ -186,26 +187,26 @@
 <ul>
 <li class="toctree-l1"><a class="reference internal" href="bibdesk_format.html">BibDesk's .bib Format</a><ul>
 <li class="toctree-l2"><a class="reference internal" href="bibdesk_format.html#the-file-header">The file header</a></li>
-<li class="toctree-l2"><a class="reference internal" href="bibdesk_format.html#document-info-the-bibdesk-info-block">Document info (the <code class="docutils literal notranslate"><span class="pre">&#64;bibdesk_info</span></code> block)</a></li>
+<li class="toctree-l2"><a class="reference internal" href="bibdesk_format.html#bibdesk-document-info">Document info (the <code class="docutils literal notranslate"><span class="pre">&#64;bibdesk_info</span></code> block)</a></li>
 <li class="toctree-l2"><a class="reference internal" href="bibdesk_format.html#date-added-and-date-modified"><code class="docutils literal notranslate"><span class="pre">date-added</span></code> and <code class="docutils literal notranslate"><span class="pre">date-modified</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="bibdesk_format.html#linked-files-bdsk-file-n-fields">Linked files (<code class="docutils literal notranslate"><span class="pre">bdsk-file-N</span></code> fields)</a></li>
 <li class="toctree-l2"><a class="reference internal" href="bibdesk_format.html#linked-urls-bdsk-url-n-fields">Linked URLs (<code class="docutils literal notranslate"><span class="pre">bdsk-url-N</span></code> fields)</a></li>
 <li class="toctree-l2"><a class="reference internal" href="bibdesk_format.html#string-macros-and-journal-abbreviations"><code class="docutils literal notranslate"><span class="pre">&#64;string</span></code> macros and journal abbreviations</a></li>
 <li class="toctree-l2"><a class="reference internal" href="bibdesk_format.html#bibdesk-static-groups">BibDesk Static Groups</a></li>
 <li class="toctree-l2"><a class="reference internal" href="bibdesk_format.html#bibdesk-smart-groups">BibDesk Smart Groups</a></li>
-<li class="toctree-l2"><a class="reference internal" href="bibdesk_format.html#empty-fields">Empty fields</a></li>
+<li class="toctree-l2"><a class="reference internal" href="bibdesk_format.html#bibdesk-empty-fields">Empty fields</a></li>
 <li class="toctree-l2"><a class="reference internal" href="bibdesk_format.html#keywords">Keywords</a></li>
 <li class="toctree-l2"><a class="reference internal" href="bibdesk_format.html#unicode-and-tex-escaped-characters">Unicode and TeX-escaped characters</a></li>
 <li class="toctree-l2"><a class="reference internal" href="bibdesk_format.html#duplicate-citation-keys">Duplicate citation keys</a></li>
 <li class="toctree-l2"><a class="reference internal" href="bibdesk_format.html#byte-exact-round-tripping">Byte-exact round-tripping</a></li>
-<li class="toctree-l2"><a class="reference internal" href="bibdesk_format.html#the-plain-format-of-exported-files">The plain format of exported files</a></li>
+<li class="toctree-l2"><a class="reference internal" href="bibdesk_format.html#bibdesk-plain-format">The plain format of exported files</a></li>
 </ul>
 </li>
 <li class="toctree-l1"><a class="reference internal" href="preprints.html">Preprints</a><ul>
 <li class="toctree-l2"><a class="reference internal" href="preprints.html#encoding-preprints-in-bibtex">Encoding preprints in BibTeX</a></li>
-<li class="toctree-l2"><a class="reference internal" href="preprints.html#how-bibdeskparser-stores-preprint-only-entries">How <code class="docutils literal notranslate"><span class="pre">bibdeskparser</span></code> stores preprint-only entries</a></li>
+<li class="toctree-l2"><a class="reference internal" href="preprints.html#preprints-convention">How <code class="docutils literal notranslate"><span class="pre">bibdeskparser</span></code> stores preprint-only entries</a></li>
 <li class="toctree-l2"><a class="reference internal" href="preprints.html#exporting-preprint-only-entries">Exporting preprint-only entries</a></li>
-<li class="toctree-l2"><a class="reference internal" href="preprints.html#the-archive-field">The <code class="docutils literal notranslate"><span class="pre">archive</span></code> field</a></li>
+<li class="toctree-l2"><a class="reference internal" href="preprints.html#preprints-archive-field">The <code class="docutils literal notranslate"><span class="pre">archive</span></code> field</a></li>
 <li class="toctree-l2"><a class="reference internal" href="preprints.html#preprint-information-on-published-papers">Preprint information on <em>published</em> papers</a></li>
 </ul>
 </li>
@@ -215,6 +216,18 @@
 <li class="toctree-l2"><a class="reference internal" href="assets.html#semantics">Semantics</a></li>
 </ul>
 </li>
+<li class="toctree-l1"><a class="reference internal" href="semantic.html">Semantic Indexing</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="semantic.html#text-as-coordinates">Text as coordinates</a></li>
+<li class="toctree-l2"><a class="reference internal" href="semantic.html#measuring-proximity">Measuring proximity</a></li>
+<li class="toctree-l2"><a class="reference internal" href="semantic.html#the-asymmetry-between-queries-and-documents">The asymmetry between queries and documents</a></li>
+<li class="toctree-l2"><a class="reference internal" href="semantic.html#the-contents-of-an-index">The contents of an index</a></li>
+<li class="toctree-l2"><a class="reference internal" href="semantic.html#which-similarities-carry-information">Which similarities carry information</a></li>
+<li class="toctree-l2"><a class="reference internal" href="semantic.html#combining-two-rankings">Combining two rankings</a></li>
+<li class="toctree-l2"><a class="reference internal" href="semantic.html#calibrating-a-similarity-into-a-readable-score">Calibrating a similarity into a readable score</a></li>
+<li class="toctree-l2"><a class="reference internal" href="semantic.html#limits-of-the-method">Limits of the method</a></li>
+<li class="toctree-l2"><a class="reference internal" href="semantic.html#stored-artifacts-and-rebuilding">Stored artifacts and rebuilding</a></li>
+</ul>
+</li>
 </ul>
 </div>
 <div class="toctree-wrapper compound">
@@ -222,28 +235,28 @@
 <ul>
 <li class="toctree-l1"><a class="reference internal" href="bib_entry_types.html">Bib Entry Types</a><ul>
 <li class="toctree-l2"><a class="reference internal" href="bib_entry_types.html#overview">Overview</a></li>
-<li class="toctree-l2"><a class="reference internal" href="bib_entry_types.html#article">article</a></li>
-<li class="toctree-l2"><a class="reference internal" href="bib_entry_types.html#book">book</a></li>
-<li class="toctree-l2"><a class="reference internal" href="bib_entry_types.html#booklet">booklet</a></li>
-<li class="toctree-l2"><a class="reference internal" href="bib_entry_types.html#commented">commented</a></li>
-<li class="toctree-l2"><a class="reference internal" href="bib_entry_types.html#conference">conference</a></li>
-<li class="toctree-l2"><a class="reference internal" href="bib_entry_types.html#electronic">electronic</a></li>
-<li class="toctree-l2"><a class="reference internal" href="bib_entry_types.html#glossdef">glossdef</a></li>
-<li class="toctree-l2"><a class="reference internal" href="bib_entry_types.html#inbook">inbook</a></li>
-<li class="toctree-l2"><a class="reference internal" href="bib_entry_types.html#incollection">incollection</a></li>
-<li class="toctree-l2"><a class="reference internal" href="bib_entry_types.html#inproceedings">inproceedings</a></li>
-<li class="toctree-l2"><a class="reference internal" href="bib_entry_types.html#jurthesis">jurthesis</a></li>
-<li class="toctree-l2"><a class="reference internal" href="bib_entry_types.html#manual">manual</a></li>
-<li class="toctree-l2"><a class="reference internal" href="bib_entry_types.html#mastersthesis">mastersthesis</a></li>
-<li class="toctree-l2"><a class="reference internal" href="bib_entry_types.html#misc">misc</a></li>
-<li class="toctree-l2"><a class="reference internal" href="bib_entry_types.html#periodical">periodical</a></li>
-<li class="toctree-l2"><a class="reference internal" href="bib_entry_types.html#phdthesis">phdthesis</a></li>
-<li class="toctree-l2"><a class="reference internal" href="bib_entry_types.html#proceedings">proceedings</a></li>
-<li class="toctree-l2"><a class="reference internal" href="bib_entry_types.html#techreport">techreport</a></li>
-<li class="toctree-l2"><a class="reference internal" href="bib_entry_types.html#unpublished">unpublished</a></li>
-<li class="toctree-l2"><a class="reference internal" href="bib_entry_types.html#url">url</a></li>
-<li class="toctree-l2"><a class="reference internal" href="bib_entry_types.html#webpage">webpage</a></li>
-<li class="toctree-l2"><a class="reference internal" href="bib_entry_types.html#fields-common-to-all-entry-types">Fields common to all entry types</a></li>
+<li class="toctree-l2"><a class="reference internal" href="bib_entry_types.html#type-article">article</a></li>
+<li class="toctree-l2"><a class="reference internal" href="bib_entry_types.html#type-book">book</a></li>
+<li class="toctree-l2"><a class="reference internal" href="bib_entry_types.html#type-booklet">booklet</a></li>
+<li class="toctree-l2"><a class="reference internal" href="bib_entry_types.html#type-commented">commented</a></li>
+<li class="toctree-l2"><a class="reference internal" href="bib_entry_types.html#type-conference">conference</a></li>
+<li class="toctree-l2"><a class="reference internal" href="bib_entry_types.html#type-electronic">electronic</a></li>
+<li class="toctree-l2"><a class="reference internal" href="bib_entry_types.html#type-glossdef">glossdef</a></li>
+<li class="toctree-l2"><a class="reference internal" href="bib_entry_types.html#type-inbook">inbook</a></li>
+<li class="toctree-l2"><a class="reference internal" href="bib_entry_types.html#type-incollection">incollection</a></li>
+<li class="toctree-l2"><a class="reference internal" href="bib_entry_types.html#type-inproceedings">inproceedings</a></li>
+<li class="toctree-l2"><a class="reference internal" href="bib_entry_types.html#type-jurthesis">jurthesis</a></li>
+<li class="toctree-l2"><a class="reference internal" href="bib_entry_types.html#type-manual">manual</a></li>
+<li class="toctree-l2"><a class="reference internal" href="bib_entry_types.html#type-mastersthesis">mastersthesis</a></li>
+<li class="toctree-l2"><a class="reference internal" href="bib_entry_types.html#type-misc">misc</a></li>
+<li class="toctree-l2"><a class="reference internal" href="bib_entry_types.html#type-periodical">periodical</a></li>
+<li class="toctree-l2"><a class="reference internal" href="bib_entry_types.html#type-phdthesis">phdthesis</a></li>
+<li class="toctree-l2"><a class="reference internal" href="bib_entry_types.html#type-proceedings">proceedings</a></li>
+<li class="toctree-l2"><a class="reference internal" href="bib_entry_types.html#type-techreport">techreport</a></li>
+<li class="toctree-l2"><a class="reference internal" href="bib_entry_types.html#type-unpublished">unpublished</a></li>
+<li class="toctree-l2"><a class="reference internal" href="bib_entry_types.html#type-url">url</a></li>
+<li class="toctree-l2"><a class="reference internal" href="bib_entry_types.html#type-webpage">webpage</a></li>
+<li class="toctree-l2"><a class="reference internal" href="bib_entry_types.html#common-fields">Fields common to all entry types</a></li>
 <li class="toctree-l2"><a class="reference internal" href="bib_entry_types.html#field-glossary">Field glossary</a></li>
 </ul>
 </li>
@@ -251,30 +264,31 @@
 <li class="toctree-l2"><a class="reference internal" href="config.html#where-the-file-is-found">Where the file is found</a></li>
 <li class="toctree-l2"><a class="reference internal" href="config.html#the-default-bib-file-option">The <code class="docutils literal notranslate"><span class="pre">default_bib_file</span></code> option</a></li>
 <li class="toctree-l2"><a class="reference internal" href="config.html#the-verify-types-and-verify-fields-flags">The <code class="docutils literal notranslate"><span class="pre">verify_types</span></code> and <code class="docutils literal notranslate"><span class="pre">verify_fields</span></code> flags</a></li>
-<li class="toctree-l2"><a class="reference internal" href="config.html#the-auto-key-table-autogenerated-citation-keys">The <code class="docutils literal notranslate"><span class="pre">[auto_key]</span></code> table: autogenerated citation keys</a></li>
-<li class="toctree-l2"><a class="reference internal" href="config.html#the-auto-file-table-autogenerated-attachment-file-names">The <code class="docutils literal notranslate"><span class="pre">[auto_file]</span></code> table: autogenerated attachment file names</a></li>
-<li class="toctree-l2"><a class="reference internal" href="config.html#the-assets-table-companion-asset-files">The <code class="docutils literal notranslate"><span class="pre">[assets]</span></code> table: companion asset files</a></li>
-<li class="toctree-l2"><a class="reference internal" href="config.html#the-add-and-add-abstract-tables-fetching-defaults">The <code class="docutils literal notranslate"><span class="pre">[add]</span></code> and <code class="docutils literal notranslate"><span class="pre">[add_abstract]</span></code> tables: fetching defaults</a></li>
-<li class="toctree-l2"><a class="reference internal" href="config.html#the-rekey-and-delete-tables-file-lifecycle-defaults">The <code class="docutils literal notranslate"><span class="pre">[rekey]</span></code> and <code class="docutils literal notranslate"><span class="pre">[delete]</span></code> tables: file lifecycle defaults</a></li>
-<li class="toctree-l2"><a class="reference internal" href="config.html#the-known-missing-table-known-missing-groups">The <code class="docutils literal notranslate"><span class="pre">[known_missing]</span></code> table: known-missing groups</a></li>
+<li class="toctree-l2"><a class="reference internal" href="config.html#config-auto-key">The <code class="docutils literal notranslate"><span class="pre">[auto_key]</span></code> table: autogenerated citation keys</a></li>
+<li class="toctree-l2"><a class="reference internal" href="config.html#config-auto-file">The <code class="docutils literal notranslate"><span class="pre">[auto_file]</span></code> table: autogenerated attachment file names</a></li>
+<li class="toctree-l2"><a class="reference internal" href="config.html#config-assets">The <code class="docutils literal notranslate"><span class="pre">[assets]</span></code> table: companion asset files</a></li>
+<li class="toctree-l2"><a class="reference internal" href="config.html#config-add">The <code class="docutils literal notranslate"><span class="pre">[add]</span></code> and <code class="docutils literal notranslate"><span class="pre">[add_abstract]</span></code> tables: fetching defaults</a></li>
+<li class="toctree-l2"><a class="reference internal" href="config.html#config-rekey-delete">The <code class="docutils literal notranslate"><span class="pre">[rekey]</span></code> and <code class="docutils literal notranslate"><span class="pre">[delete]</span></code> tables: file lifecycle defaults</a></li>
+<li class="toctree-l2"><a class="reference internal" href="config.html#config-known-missing">The <code class="docutils literal notranslate"><span class="pre">[known_missing]</span></code> table: known-missing groups</a></li>
+<li class="toctree-l2"><a class="reference internal" href="config.html#config-semantic">The <code class="docutils literal notranslate"><span class="pre">[semantic]</span></code> table: embedding indexes</a></li>
 <li class="toctree-l2"><a class="reference internal" href="config.html#the-initials-table-acronym-exceptions">The <code class="docutils literal notranslate"><span class="pre">[initials]</span></code> table: acronym exceptions</a></li>
-<li class="toctree-l2"><a class="reference internal" href="config.html#the-journal-macros-table-journal-name-to-macro-mappings">The <code class="docutils literal notranslate"><span class="pre">[journal_macros]</span></code> table: journal-name-to-macro mappings</a></li>
-<li class="toctree-l2"><a class="reference internal" href="config.html#the-preprint-archives-table-recognized-preprint-servers">The <code class="docutils literal notranslate"><span class="pre">[preprint_archives]</span></code> table: recognized preprint servers</a></li>
-<li class="toctree-l2"><a class="reference internal" href="config.html#the-preprint-export-option">The <code class="docutils literal notranslate"><span class="pre">preprint_export</span></code> option</a></li>
+<li class="toctree-l2"><a class="reference internal" href="config.html#config-journal-macros">The <code class="docutils literal notranslate"><span class="pre">[journal_macros]</span></code> table: journal-name-to-macro mappings</a></li>
+<li class="toctree-l2"><a class="reference internal" href="config.html#config-preprint-archives">The <code class="docutils literal notranslate"><span class="pre">[preprint_archives]</span></code> table: recognized preprint servers</a></li>
+<li class="toctree-l2"><a class="reference internal" href="config.html#config-preprint-export">The <code class="docutils literal notranslate"><span class="pre">preprint_export</span></code> option</a></li>
 <li class="toctree-l2"><a class="reference internal" href="config.html#the-protected-words-list">The <code class="docutils literal notranslate"><span class="pre">protected_words</span></code> list</a></li>
-<li class="toctree-l2"><a class="reference internal" href="config.html#custom-and-extended-entry-types">Custom and extended entry types</a></li>
+<li class="toctree-l2"><a class="reference internal" href="config.html#config-types">Custom and extended entry types</a></li>
 <li class="toctree-l2"><a class="reference internal" href="config.html#custom-fields">Custom fields</a></li>
 <li class="toctree-l2"><a class="reference internal" href="config.html#a-complete-example">A complete example</a></li>
 </ul>
 </li>
 <li class="toctree-l1"><a class="reference internal" href="specifiers.html">Format Specifiers</a><ul>
 <li class="toctree-l2"><a class="reference internal" href="specifiers.html#specifiers">Specifiers</a></li>
-<li class="toctree-l2"><a class="reference internal" href="specifiers.html#venue-initials-c-and-the-initials-mapping">Venue initials: <code class="docutils literal notranslate"><span class="pre">%c</span></code> and the <code class="docutils literal notranslate"><span class="pre">[initials]</span></code> mapping</a></li>
-<li class="toctree-l2"><a class="reference internal" href="specifiers.html#unique-specifiers">Unique specifiers</a></li>
-<li class="toctree-l2"><a class="reference internal" href="specifiers.html#sanitization">Sanitization</a></li>
-<li class="toctree-l2"><a class="reference internal" href="specifiers.html#file-name-formats">File-name formats</a></li>
-<li class="toctree-l2"><a class="reference internal" href="specifiers.html#asset-path-patterns">Asset path patterns</a></li>
-<li class="toctree-l2"><a class="reference internal" href="specifiers.html#differences-from-bibdesk">Differences from BibDesk</a></li>
+<li class="toctree-l2"><a class="reference internal" href="specifiers.html#specifiers-initials">Venue initials: <code class="docutils literal notranslate"><span class="pre">%c</span></code> and the <code class="docutils literal notranslate"><span class="pre">[initials]</span></code> mapping</a></li>
+<li class="toctree-l2"><a class="reference internal" href="specifiers.html#specifiers-unique">Unique specifiers</a></li>
+<li class="toctree-l2"><a class="reference internal" href="specifiers.html#specifiers-sanitization">Sanitization</a></li>
+<li class="toctree-l2"><a class="reference internal" href="specifiers.html#specifiers-files">File-name formats</a></li>
+<li class="toctree-l2"><a class="reference internal" href="specifiers.html#specifiers-assets">Asset path patterns</a></li>
+<li class="toctree-l2"><a class="reference internal" href="specifiers.html#specifiers-differences">Differences from BibDesk</a></li>
 </ul>
 </li>
 <li class="toctree-l1"><a class="reference internal" href="cli.html">CLI</a><ul>
@@ -284,6 +298,7 @@
 <li class="toctree-l2"><a class="reference internal" href="cli.html#creating-a-library">Creating a library</a></li>
 <li class="toctree-l2"><a class="reference internal" href="cli.html#inspecting">Inspecting</a></li>
 <li class="toctree-l2"><a class="reference internal" href="cli.html#rendering-and-exporting">Rendering and exporting</a></li>
+<li class="toctree-l2"><a class="reference internal" href="cli.html#semantic-indexing">Semantic indexing</a></li>
 <li class="toctree-l2"><a class="reference internal" href="cli.html#entries">Entries</a></li>
 <li class="toctree-l2"><a class="reference internal" href="cli.html#adding-entries">Adding entries</a></li>
 <li class="toctree-l2"><a class="reference internal" href="cli.html#abstracts-preprints-and-dois">Abstracts, preprints, and DOIs</a></li>
@@ -310,8 +325,7 @@
 <li class="toctree-l2"><a class="reference internal" href="contributing.html#development-setup">Development Setup</a></li>
 <li class="toctree-l2"><a class="reference internal" href="contributing.html#pull-request-guidelines">Pull Request Guidelines</a></li>
 <li class="toctree-l2"><a class="reference internal" href="contributing.html#branching-model">Branching Model</a></li>
-<li class="toctree-l2"><a class="reference internal" href="contributing.html#commit-messages">Commit Messages</a></li>
-<li class="toctree-l2"><a class="reference internal" href="contributing.html#pull-request-description">Pull Request Description</a></li>
+<li class="toctree-l2"><a class="reference internal" href="contributing.html#commit-messages-and-pull-requests">Commit Messages and Pull Requests</a></li>
 <li class="toctree-l2"><a class="reference internal" href="contributing.html#testing">Testing</a></li>
 <li class="toctree-l2"><a class="reference internal" href="contributing.html#code-style">Code Style</a></li>
 <li class="toctree-l2"><a class="reference internal" href="contributing.html#documentation">Documentation</a></li>
@@ -325,6 +339,7 @@
 </ul>
 </li>
 <li class="toctree-l1"><a class="reference internal" href="changelog.html">Changelog</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="changelog.html#unreleased">Unreleased</a></li>
 <li class="toctree-l2"><a class="reference internal" href="changelog.html#v0-8-1-2026-08-21">v0.8.1 - 2026-08-21</a></li>
 <li class="toctree-l2"><a class="reference internal" href="changelog.html#v0-8-0-2026-08-03">v0.8.0 - 2026-08-03</a></li>
 <li class="toctree-l2"><a class="reference internal" href="changelog.html#v0-7-0-2026-07-28">v0.7.0 - 2026-07-28</a></li>
@@ -359,7 +374,7 @@
 
   <div role="contentinfo">
     <p>&#169; Copyright 2026, Michael Goerz.
-      <span class="lastupdated">Last updated on Aug 21, 2026.
+      <span class="lastupdated">Last updated on Dec 05, 2026.
       </span></p>
   </div>
 

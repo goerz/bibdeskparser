@@ -6,7 +6,7 @@
   <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>How-to Guides &mdash; BibDeskParser 0.8.1 documentation</title>
+  <title>How-to Guides &mdash; BibDeskParser 0.8.1+dev (afbce00) documentation</title>
       <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=d75fae25" />
       <link rel="stylesheet" type="text/css" href="_static/css/theme.css?v=9edc463e" />
       <link rel="stylesheet" type="text/css" href="_static/graphviz.css?v=4ae1632d" />
@@ -16,7 +16,7 @@
   
       <script src="_static/jquery.js?v=5d32c60e"></script>
       <script src="_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
-      <script src="_static/documentation_options.js?v=ec16d22d"></script>
+      <script src="_static/documentation_options.js?v=653f7617"></script>
       <script src="_static/doctools.js?v=fd6eb6e6"></script>
       <script src="_static/sphinx_highlight.js?v=6ffebe34"></script>
       <script src="_static/clipboard.min.js?v=a7894cd8"></script>
@@ -39,7 +39,7 @@
   </a>
 
   <div class="version">
-    v0.8.1
+    v0.8.1+dev
   </div>
 <div role="search">
   <form id="rtd-search-form" class="wy-form" action="search.html" method="get">
@@ -60,27 +60,27 @@
 <ul class="current">
 <li class="toctree-l1 current"><a class="current reference internal" href="#">How-to Guides</a><ul>
 <li class="toctree-l2"><a class="reference internal" href="#how-to-manage-file-attachments">How to manage file attachments</a></li>
-<li class="toctree-l2"><a class="reference internal" href="#how-to-auto-file-attachments">How to auto-file attachments</a></li>
-<li class="toctree-l2"><a class="reference internal" href="#how-to-reconcile-attachments-against-a-folder-of-pdfs">How to reconcile attachments against a folder of PDFs</a></li>
-<li class="toctree-l2"><a class="reference internal" href="#how-to-track-companion-asset-files">How to track companion (asset) files</a></li>
-<li class="toctree-l2"><a class="reference internal" href="#how-to-define-or-rename-a-string-macro-journal-abbreviation">How to define or rename a <code class="docutils literal notranslate"><span class="pre">&#64;string</span></code> macro (journal abbreviation)</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#howto-auto-file">How to auto-file attachments</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#howto-reconcile-attachments">How to reconcile attachments against a folder of PDFs</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#howto-assets">How to track companion (asset) files</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#howto-string-macros">How to define or rename a <code class="docutils literal notranslate"><span class="pre">&#64;string</span></code> macro (journal abbreviation)</a></li>
 <li class="toctree-l2"><a class="reference internal" href="#how-to-organize-entries-into-groups">How to organize entries into groups</a></li>
 <li class="toctree-l2"><a class="reference internal" href="#how-to-tag-entries-with-keywords">How to tag entries with keywords</a></li>
 <li class="toctree-l2"><a class="reference internal" href="#how-to-store-database-level-metadata-document-info">How to store database-level metadata (document info)</a></li>
 <li class="toctree-l2"><a class="reference internal" href="#how-to-search-a-library">How to search a library</a></li>
 <li class="toctree-l2"><a class="reference internal" href="#how-to-find-and-resolve-duplicate-citation-keys">How to find and resolve duplicate citation keys</a></li>
-<li class="toctree-l2"><a class="reference internal" href="#how-to-automatically-generate-citation-keys">How to automatically generate citation keys</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#howto-auto-keys">How to automatically generate citation keys</a></li>
 <li class="toctree-l2"><a class="reference internal" href="#how-to-add-a-reference-from-a-doi-arxiv-id-or-search-query">How to add a reference from a DOI, arXiv ID, or search query</a></li>
-<li class="toctree-l2"><a class="reference internal" href="#how-to-fill-in-missing-abstracts">How to fill in missing abstracts</a></li>
-<li class="toctree-l2"><a class="reference internal" href="#how-to-fill-in-missing-arxiv-identifiers">How to fill in missing arXiv identifiers</a></li>
-<li class="toctree-l2"><a class="reference internal" href="#how-to-fill-in-missing-dois">How to fill in missing DOIs</a></li>
-<li class="toctree-l2"><a class="reference internal" href="#how-to-manage-preprint-only-publications">How to manage preprint-only publications</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#howto-add-abstract">How to fill in missing abstracts</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#howto-add-preprint">How to fill in missing arXiv identifiers</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#howto-add-doi">How to fill in missing DOIs</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#howto-preprints">How to manage preprint-only publications</a></li>
 <li class="toctree-l2"><a class="reference internal" href="#how-to-import-bibtex-entries-from-a-publisher-or-another-library">How to import BibTeX entries from a publisher or another library</a></li>
 <li class="toctree-l2"><a class="reference internal" href="#how-to-edit-an-entry-in-your-text-editor">How to edit an entry in your text editor</a></li>
 <li class="toctree-l2"><a class="reference internal" href="#how-to-render-a-bibliography-in-a-specific-citation-format">How to render a bibliography in a specific citation format</a></li>
-<li class="toctree-l2"><a class="reference internal" href="#how-to-give-an-ai-coding-agent-access-to-your-library">How to give an AI coding agent access to your library</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#howto-ai">How to give an AI coding agent access to your library</a></li>
 <li class="toctree-l2"><a class="reference internal" href="#how-to-export-a-minimal-bibtex-file-for-latex">How to export a minimal BibTeX file for LaTeX</a></li>
-<li class="toctree-l2"><a class="reference internal" href="#how-to-manage-an-exported-bib-file">How to manage an exported <code class="docutils literal notranslate"><span class="pre">.bib</span></code> file</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#howto-manage-export">How to manage an exported <code class="docutils literal notranslate"><span class="pre">.bib</span></code> file</a></li>
 </ul>
 </li>
 </ul>
@@ -89,6 +89,7 @@
 <li class="toctree-l1"><a class="reference internal" href="bibdesk_format.html">BibDesk's .bib Format</a></li>
 <li class="toctree-l1"><a class="reference internal" href="preprints.html">Preprints</a></li>
 <li class="toctree-l1"><a class="reference internal" href="assets.html">External Assets</a></li>
+<li class="toctree-l1"><a class="reference internal" href="semantic.html">Semantic Indexing</a></li>
 </ul>
 <p class="caption" role="heading"><span class="caption-text">Reference</span></p>
 <ul>
@@ -217,8 +218,8 @@ feature). See <a class="reference internal" href="#howto-auto-file"><span class=
 </pre></div>
 </div>
 </section>
-<section id="how-to-auto-file-attachments">
-<span id="howto-auto-file"></span><h2>How to auto-file attachments<a class="headerlink" href="#how-to-auto-file-attachments" title="Link to this heading"></a></h2>
+<section id="howto-auto-file">
+<span id="how-to-auto-file-attachments"></span><h2>How to auto-file attachments<a class="headerlink" href="#howto-auto-file" title="Link to this heading"></a></h2>
 <p>Instead of naming every attachment by hand, let <code class="docutils literal notranslate"><span class="pre">bibdeskparser</span></code> <em>auto-file</em> them (BibDesk’s AutoFile feature): move each file into a configured location and rename it according to a <a class="reference internal" href="specifiers.html#specifiers-files"><span class="std std-ref">file-name format</span></a>. Configure it once in the <a class="reference internal" href="config.html#config-auto-file"><span class="std std-ref"><code class="docutils literal notranslate"><span class="pre">[auto_file]</span></code> table</span></a> of <code class="docutils literal notranslate"><span class="pre">bibdeskparser.toml</span></code>:</p>
 <div class="highlight-toml notranslate"><div class="highlight"><pre><span></span><span class="k">[auto_file]</span>
 <span class="n">format_spec</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"%f{Cite Key}%u0%e"</span><span class="w">  </span><span class="c1"># &lt;citation key&gt;&lt;the file's extension&gt;</span>
@@ -267,8 +268,8 @@ feature). See <a class="reference internal" href="#howto-auto-file"><span class=
 </div>
 <p>(Conversely, <code class="docutils literal notranslate"><span class="pre">auto_file_location=&quot;&quot;</span></code> forces a plain attach even with <code class="docutils literal notranslate"><span class="pre">file_automatically</span> <span class="pre">=</span> <span class="pre">true</span></code>.)</p>
 </section>
-<section id="how-to-reconcile-attachments-against-a-folder-of-pdfs">
-<span id="howto-reconcile-attachments"></span><h2>How to reconcile attachments against a folder of PDFs<a class="headerlink" href="#how-to-reconcile-attachments-against-a-folder-of-pdfs" title="Link to this heading"></a></h2>
+<section id="howto-reconcile-attachments">
+<span id="how-to-reconcile-attachments-against-a-folder-of-pdfs"></span><h2>How to reconcile attachments against a folder of PDFs<a class="headerlink" href="#howto-reconcile-attachments" title="Link to this heading"></a></h2>
 <p>Two questions come up when a library and its folder of PDFs drift apart: which entries still lack a PDF, and which PDFs on disk no entry links. Both are read-only CLI queries.</p>
 <p>List the entries with no attachment with <a class="reference internal" href="cli.html#cli-keys"><span class="std std-ref"><code class="docutils literal notranslate"><span class="pre">keys</span> <span class="pre">--without-files</span></code></span></a> (<code class="docutils literal notranslate"><span class="pre">--with-files</span></code> gives the complement):</p>
 <div class="highlight-console notranslate"><div class="highlight"><pre><span></span><span class="gp">$ </span>bibdeskparser<span class="w"> </span>keys<span class="w"> </span>tests/Refs/refs.bib<span class="w"> </span>--without-files
@@ -292,8 +293,8 @@ feature). See <a class="reference internal" href="#howto-auto-file"><span class=
 </pre></div>
 </div>
 </section>
-<section id="how-to-track-companion-asset-files">
-<span id="howto-assets"></span><h2>How to track companion (asset) files<a class="headerlink" href="#how-to-track-companion-asset-files" title="Link to this heading"></a></h2>
+<section id="howto-assets">
+<span id="how-to-track-companion-asset-files"></span><h2>How to track companion (asset) files<a class="headerlink" href="#howto-assets" title="Link to this heading"></a></h2>
 <p>Files that belong to an entry without being attachments – a written summary, an extracted full text – are declared as path patterns in the <a class="reference internal" href="config.html#config-assets"><span class="std std-ref"><code class="docutils literal notranslate"><span class="pre">[assets]</span></code> table</span></a> of <code class="docutils literal notranslate"><span class="pre">bibdeskparser.toml</span></code> (see <a class="reference internal" href="assets.html#external-assets"><span class="std std-ref">External Assets</span></a> for the concept):</p>
 <!-- notest -->
 <div class="highlight-toml notranslate"><div class="highlight"><pre><span></span><span class="k">[assets]</span>
@@ -330,8 +331,8 @@ feature). See <a class="reference internal" href="#howto-auto-file"><span class=
 </div>
 <p>The files follow the entry through its lifecycle: <code class="docutils literal notranslate"><span class="pre">rekey</span></code> moves them to the paths the new key resolves to, and <code class="docutils literal notranslate"><span class="pre">delete</span> <span class="pre">--remove-assets</span></code> deletes them with the entry (see the <a class="reference internal" href="config.html#config-rekey-delete"><span class="std std-ref"><code class="docutils literal notranslate"><span class="pre">[rekey]</span></code> and <code class="docutils literal notranslate"><span class="pre">[delete]</span></code> tables</span></a>).</p>
 </section>
-<section id="how-to-define-or-rename-a-string-macro-journal-abbreviation">
-<span id="howto-string-macros"></span><h2>How to define or rename a <code class="docutils literal notranslate"><span class="pre">&#64;string</span></code> macro (journal abbreviation)<a class="headerlink" href="#how-to-define-or-rename-a-string-macro-journal-abbreviation" title="Link to this heading"></a></h2>
+<section id="howto-string-macros">
+<span id="how-to-define-or-rename-a-string-macro-journal-abbreviation"></span><h2>How to define or rename a <code class="docutils literal notranslate"><span class="pre">&#64;string</span></code> macro (journal abbreviation)<a class="headerlink" href="#howto-string-macros" title="Link to this heading"></a></h2>
 <p>Define a macro through <a class="reference internal" href="apidocs/bibdeskparser/bibdeskparser.html#bibdeskparser.Library.strings" title="bibdeskparser.library.Library.strings"><code class="xref py py-attr docutils literal notranslate"><span class="pre">Library.strings</span></code></a>, then reference it in a field with a bare (unquoted) string; rename it everywhere it is used with <a class="reference internal" href="apidocs/bibdeskparser/bibdeskparser.html#bibdeskparser.Library.rename_string" title="bibdeskparser.library.Library.rename_string"><code class="xref py py-meth docutils literal notranslate"><span class="pre">Library.rename_string</span></code></a>. Here, a long book series title is turned into a macro:</p>
 <div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">bib</span><span class="o">.</span><span class="n">strings</span><span class="p">[</span><span class="s2">"aamop"</span><span class="p">]</span> <span class="o">=</span> <span class="p">(</span>
 <span class="gp">... </span>    <span class="s2">"Advances In Atomic, Molecular, and Optical Physics"</span>
@@ -539,8 +540,8 @@ feature). See <a class="reference internal" href="#howto-auto-file"><span class=
 </pre></div>
 </div>
 </section>
-<section id="how-to-automatically-generate-citation-keys">
-<span id="howto-auto-keys"></span><h2>How to automatically generate citation keys<a class="headerlink" href="#how-to-automatically-generate-citation-keys" title="Link to this heading"></a></h2>
+<section id="howto-auto-keys">
+<span id="how-to-automatically-generate-citation-keys"></span><h2>How to automatically generate citation keys<a class="headerlink" href="#howto-auto-keys" title="Link to this heading"></a></h2>
 <p>Configure an auto-key format (in BibDesk’s <a class="reference internal" href="specifiers.html#format-specifiers"><span class="std std-ref">format-specifier language</span></a>) in your <code class="docutils literal notranslate"><span class="pre">bibdeskparser.toml</span></code>, then call <a class="reference internal" href="apidocs/bibdeskparser/bibdeskparser.html#bibdeskparser.Library.rekey" title="bibdeskparser.library.Library.rekey"><code class="xref py py-meth docutils literal notranslate"><span class="pre">Library.rekey</span></code></a> with just the old key:</p>
 <div class="highlight-toml notranslate"><div class="highlight"><pre><span></span><span class="k">[auto_key]</span>
 <span class="n">format_spec</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"%a1%c{journal}0%Y%u0"</span>
@@ -598,8 +599,8 @@ feature). See <a class="reference internal" href="#howto-auto-file"><span class=
 </pre></div>
 </div>
 </section>
-<section id="how-to-fill-in-missing-abstracts">
-<span id="howto-add-abstract"></span><h2>How to fill in missing abstracts<a class="headerlink" href="#how-to-fill-in-missing-abstracts" title="Link to this heading"></a></h2>
+<section id="howto-add-abstract">
+<span id="how-to-fill-in-missing-abstracts"></span><h2>How to fill in missing abstracts<a class="headerlink" href="#howto-add-abstract" title="Link to this heading"></a></h2>
 <p><a class="reference internal" href="apidocs/bibdeskparser/bibdeskparser.html#bibdeskparser.Library.add_abstract" title="bibdeskparser.library.Library.add_abstract"><code class="xref py py-meth docutils literal notranslate"><span class="pre">Library.add_abstract</span></code></a> fetches the abstract of an existing entry – from Crossref (via the entry’s <code class="docutils literal notranslate"><span class="pre">doi</span></code>), the entry’s attached PDF (requires the <a class="reference external" href="https://poppler.freedesktop.org">poppler</a> <code class="docutils literal notranslate"><span class="pre">pdftotext</span></code> tool), the arXiv API (via <code class="docutils literal notranslate"><span class="pre">eprint</span></code>), or Semantic Scholar – cleans it to plain-unicode prose, and stores it in the entry’s <code class="docutils literal notranslate"><span class="pre">abstract</span></code> field:</p>
 <div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">result</span> <span class="o">=</span> <span class="n">bib</span><span class="o">.</span><span class="n">add_abstract</span><span class="p">(</span><span class="s2">"SauvagePRXQ2020"</span><span class="p">)</span>
 <span class="n">bib</span><span class="o">.</span><span class="n">save</span><span class="p">()</span>
@@ -635,8 +636,8 @@ feature). See <a class="reference internal" href="#howto-auto-file"><span class=
 </div>
 <p>An <em>empty</em> <code class="docutils literal notranslate"><span class="pre">abstract</span></code> field cannot serve as the marker: BibDesk deletes empty fields whenever it saves the library, while a static group survives (see <a class="reference internal" href="bibdesk_format.html#bibdesk-empty-fields"><span class="std std-ref">Empty fields</span></a>).</p>
 </section>
-<section id="how-to-fill-in-missing-arxiv-identifiers">
-<span id="howto-add-preprint"></span><h2>How to fill in missing arXiv identifiers<a class="headerlink" href="#how-to-fill-in-missing-arxiv-identifiers" title="Link to this heading"></a></h2>
+<section id="howto-add-preprint">
+<span id="how-to-fill-in-missing-arxiv-identifiers"></span><h2>How to fill in missing arXiv identifiers<a class="headerlink" href="#howto-add-preprint" title="Link to this heading"></a></h2>
 <p><a class="reference internal" href="apidocs/bibdeskparser/bibdeskparser.html#bibdeskparser.Library.add_preprint" title="bibdeskparser.library.Library.add_preprint"><code class="xref py py-meth docutils literal notranslate"><span class="pre">Library.add_preprint</span></code></a> searches arXiv for the preprint of an existing entry and records its identifier in the entry’s <code class="docutils literal notranslate"><span class="pre">eprint</span></code> field (along with <code class="docutils literal notranslate"><span class="pre">archiveprefix</span> <span class="pre">=</span> <span class="pre">arXiv</span></code> and the preprint’s primary category in <code class="docutils literal notranslate"><span class="pre">primaryclass</span></code>):</p>
 <div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">result</span> <span class="o">=</span> <span class="n">bib</span><span class="o">.</span><span class="n">add_preprint</span><span class="p">(</span><span class="s2">"WinckelIP2008"</span><span class="p">)</span>
 <span class="n">bib</span><span class="o">.</span><span class="n">save</span><span class="p">()</span>
@@ -669,8 +670,8 @@ feature). See <a class="reference internal" href="#howto-auto-file"><span class=
 </div>
 <p>The search respects the arXiv API’s rate limit of one request every three seconds, so filling in a large library takes time – let it run.</p>
 </section>
-<section id="how-to-fill-in-missing-dois">
-<span id="howto-add-doi"></span><h2>How to fill in missing DOIs<a class="headerlink" href="#how-to-fill-in-missing-dois" title="Link to this heading"></a></h2>
+<section id="howto-add-doi">
+<span id="how-to-fill-in-missing-dois"></span><h2>How to fill in missing DOIs<a class="headerlink" href="#howto-add-doi" title="Link to this heading"></a></h2>
 <p><a class="reference internal" href="apidocs/bibdeskparser/bibdeskparser.html#bibdeskparser.Library.add_doi" title="bibdeskparser.library.Library.add_doi"><code class="xref py py-meth docutils literal notranslate"><span class="pre">Library.add_doi</span></code></a> looks up the DOI of an existing entry and records it in the entry’s <code class="docutils literal notranslate"><span class="pre">doi</span></code> field:</p>
 <div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">result</span> <span class="o">=</span> <span class="n">bib</span><span class="o">.</span><span class="n">add_doi</span><span class="p">(</span><span class="s2">"DevoretLH1995"</span><span class="p">)</span>
 <span class="n">bib</span><span class="o">.</span><span class="n">save</span><span class="p">()</span>
@@ -700,8 +701,8 @@ feature). See <a class="reference internal" href="#howto-auto-file"><span class=
 </div>
 <p>A <a class="reference internal" href="preprints.html"><span class="doc std std-doc">preprint-only</span></a> entry is skipped: a search would turn up the DOI of the <em>published version</em>, which does not belong on a preprint reference. If the work has in fact been published, update the entry to the published version instead (see the next recipe).</p>
 </section>
-<section id="how-to-manage-preprint-only-publications">
-<span id="howto-preprints"></span><h2>How to manage preprint-only publications<a class="headerlink" href="#how-to-manage-preprint-only-publications" title="Link to this heading"></a></h2>
+<section id="howto-preprints">
+<span id="how-to-manage-preprint-only-publications"></span><h2>How to manage preprint-only publications<a class="headerlink" href="#howto-preprints" title="Link to this heading"></a></h2>
 <p><code class="docutils literal notranslate"><span class="pre">bibdeskparser</span></code> stores a preprint-only work as an <code class="docutils literal notranslate"><span class="pre">&#64;unpublished</span></code> entry that carries the structured <code class="docutils literal notranslate"><span class="pre">eprint</span></code>/<code class="docutils literal notranslate"><span class="pre">archiveprefix</span></code>/<code class="docutils literal notranslate"><span class="pre">primaryclass</span></code> fields, a <em>pseudo-journal</em> like <code class="docutils literal notranslate"><span class="pre">arXiv:2205.15044</span></code>, <code class="docutils literal notranslate"><span class="pre">bioRxiv:2022.09.09.507322</span></code>, or <code class="docutils literal notranslate"><span class="pre">HAL:hal-00640217</span></code>, a <code class="docutils literal notranslate"><span class="pre">doi</span></code>, and a publication-status <code class="docutils literal notranslate"><span class="pre">note</span></code> – see <a class="reference internal" href="preprints.html"><span class="doc std std-doc">Preprints</span></a> for this convention and the reasoning behind it.</p>
 <p>To add a preprint from arXiv, pass its identifier (or its <code class="docutils literal notranslate"><span class="pre">arxiv.org</span></code> URL) to <a class="reference internal" href="cli.html#cli-add"><span class="std std-ref"><code class="docutils literal notranslate"><span class="pre">add</span></code></span></a>, which fetches the metadata and creates the entry in this form:</p>
 <div class="highlight-console notranslate"><div class="highlight"><pre><span></span><span class="gp">$ </span>bibdeskparser<span class="w"> </span>add<span class="w"> </span>tests/Refs/refs.bib<span class="w"> </span><span class="m">2212</span>.12602
@@ -815,10 +816,10 @@ feature). See <a class="reference internal" href="#howto-auto-file"><span class=
 </pre></div>
 </div>
 </section>
-<section id="how-to-give-an-ai-coding-agent-access-to-your-library">
-<span id="howto-ai"></span><h2>How to give an AI coding agent access to your library<a class="headerlink" href="#how-to-give-an-ai-coding-agent-access-to-your-library" title="Link to this heading"></a></h2>
+<section id="howto-ai">
+<span id="how-to-give-an-ai-coding-agent-access-to-your-library"></span><h2>How to give an AI coding agent access to your library<a class="headerlink" href="#howto-ai" title="Link to this heading"></a></h2>
 <p><code class="docutils literal notranslate"><span class="pre">bibdeskparser</span></code> ships no dedicated AI integration, because it does not need one: the <a class="reference internal" href="cli.html#cli"><span class="std std-ref">command-line tool</span></a> <em>is</em> the integration surface. Any agent that can run shell commands, such as <a class="reference external" href="https://claude.com/claude-code">Claude Code</a>, can inspect and edit your BibDesk library by calling <code class="docutils literal notranslate"><span class="pre">bibdeskparser</span></code>. Each invocation is a one-shot process that loads the <code class="docutils literal notranslate"><span class="pre">.bib</span></code> file, does its work, and exits, so there is no server to run and nothing to keep alive.</p>
-<p><strong>1. Put the tool on <code class="docutils literal notranslate"><span class="pre">PATH</span></code>.</strong> Install the package into an environment the agent can reach (see <a class="reference internal" href="readme.html"><span class="doc std std-doc">Installation</span></a>); the simplest way is <code class="docutils literal notranslate"><span class="pre">uv</span> <span class="pre">tool</span> <span class="pre">install</span> <span class="pre">bibdeskparser</span></code>. Verify that <code class="docutils literal notranslate"><span class="pre">bibdeskparser</span></code> runs from a plain shell:</p>
+<p><strong>1. Put the tool on <code class="docutils literal notranslate"><span class="pre">PATH</span></code>.</strong> Install the package into an environment the agent can reach (see <a class="reference internal" href="readme.html"><span class="doc std std-doc">Installation</span></a>); the simplest way is <code class="docutils literal notranslate"><span class="pre">uv</span> <span class="pre">tool</span> <span class="pre">install</span> <span class="pre">bibdeskparser</span></code>, or <code class="docutils literal notranslate"><span class="pre">uv</span> <span class="pre">tool</span> <span class="pre">install</span> <span class="pre">&quot;bibdeskparser[semantic]&quot;</span></code> to also give the agent the <a class="reference internal" href="semantic.html#semantic-indexing"><span class="std std-ref">semantic indexing</span></a> commands. Verify that <code class="docutils literal notranslate"><span class="pre">bibdeskparser</span></code> runs from a plain shell:</p>
 <div class="highlight-console notranslate"><div class="highlight"><pre><span></span><span class="gp">$ </span>bibdeskparser<span class="w"> </span>--version
 </pre></div>
 </div>
@@ -889,8 +890,8 @@ through <span class="sb">`edit --stdin`</span>.
 </pre></div>
 </div>
 </section>
-<section id="how-to-manage-an-exported-bib-file">
-<span id="howto-manage-export"></span><h2>How to manage an exported <code class="docutils literal notranslate"><span class="pre">.bib</span></code> file<a class="headerlink" href="#how-to-manage-an-exported-bib-file" title="Link to this heading"></a></h2>
+<section id="howto-manage-export">
+<span id="how-to-manage-an-exported-bib-file"></span><h2>How to manage an exported <code class="docutils literal notranslate"><span class="pre">.bib</span></code> file<a class="headerlink" href="#howto-manage-export" title="Link to this heading"></a></h2>
 <p>Files created by <code class="docutils literal notranslate"><span class="pre">export</span></code> are plain BibTeX: no BibDesk header, no groups, no attachments, no date bookkeeping. Treat such a file as a snapshot of your library, taken for one paper: corrections belong in the library, and the file is refreshed from it.</p>
 <p>Create the file by exporting the entries the paper cites:</p>
 <div class="highlight-console notranslate"><div class="highlight"><pre><span></span><span class="gp">$ </span>bibdeskparser<span class="w"> </span><span class="nb">export</span><span class="w"> </span>tests/Refs/refs.bib<span class="w"> </span>GrondPRA2009a<span class="w"> </span>Evans1983<span class="w"> </span>--outfile<span class="w"> </span>paper.bib
@@ -930,7 +931,7 @@ through <span class="sb">`edit --stdin`</span>.
 
   <div role="contentinfo">
     <p>&#169; Copyright 2026, Michael Goerz.
-      <span class="lastupdated">Last updated on Aug 21, 2026.
+      <span class="lastupdated">Last updated on Dec 05, 2026.
       </span></p>
   </div>
 
