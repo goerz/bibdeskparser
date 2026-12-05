@@ -34,9 +34,9 @@ Before the 1.0 release, backwards compatibility is not a concern. The API should
 - Both CLI doc surfaces (`cli.py` `--help` docstrings and `docs/sources/cli.md`) use a terse reference style: a short description, then (for a command whose options do more than `--json`) an `**Options**` rubric with one `- \`--flag\` -- effect` bullet per option, then the examples. Render every enumeration (`check` audits, `search` match levels, JSON fields) as an itemized list, not prose. State current behavior concisely; don't spell out rationale or edge cases that a later change can break.
 - `Entry` never holds a reference back to its owning `Library` (no `Entry._library`/`Entry._owner` backref), and `Entry.key` is read-only for this reason (renaming an attached entry is a `Library`-only operation, via `Library.rekey`). The `Library` → `Entry` relationship is one-way: `Library` pushes updates into an `Entry` when needed (e.g. `entry._groups = ...`), but `Entry` never calls back into `Library`. If a new feature seems to require such a backref, change which object owns the mutation (typically: add the method to `Library`) instead of adding the reference.
 
-See @CONTRIBUTING.md, but do not make commits or pull requests until specifically asked to do so.
+See @CONTRIBUTING.md.
 
-When a commit is requested, its message must describe the change in a self-contained way and must not reference the issue it addresses — no `#N` references and no `Closes #N` line. The issue reference and any discussion of how the change relates to the issue belong in a separate PR message instead; draft it in `./pr_message.md`, without hard-wrapping (GitHub-flavored markdown preserves line breaks, unlike the hard-wrapped commit message body). It should have a "Closes #N" in the last line. A PR that is not in response to an issue needs a separate PR message only if it has multiple commits; for a single commit, GitHub turns the commit message into the PR message automatically.
+Draft pull request descriptions in `./pr_message.md`.
 
 When creating issues, the issue text must be GitHub-flavored markdown without hard-wrapping.
 
